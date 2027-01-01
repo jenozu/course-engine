@@ -1,0 +1,2 @@
+# Development approach
+Build a small complete working product, observe real behavior, fix demonstrated problems, then improve. Split work into manageable increments without exhaustive planning. Prioritize security, data integrity, source accuracy and working exports. Defer noncritical polish. Use scoped branches and PRs; publish durable evidence and handoffs in the repository. Preserve main until owner approval. Never commit secrets or personal learner data. Keep implementation simple; avoid unnecessary services and dependencies.
