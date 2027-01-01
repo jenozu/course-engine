@@ -1,0 +1,4 @@
+# Preliminary instructional principles
+Competency over completion; depth over volume; practice over passive consumption; evidence over assumptions; progressive complexity; subject-specific adaptation; portability and accessibility.
+Use backward design: outcome -> acceptable evidence -> learning activities. Align every objective with instruction and assessment. Teach prerequisites before dependent skills. Provide worked examples then fade assistance. Include independent transfer tasks and delayed retrieval where appropriate. Do not enforce fixed lesson lengths or assume self-reported learning styles predict effective instruction.
+These are preliminary design rules pending research and pilot validation.
