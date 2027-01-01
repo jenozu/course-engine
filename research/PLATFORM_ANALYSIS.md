@@ -1,0 +1,4 @@
+# Platform analysis plan
+Not yet conducted.
+Study Codecademy (interactive feedback), Coursera (module organization), freeCodeCamp (progressive exercises), The Odin Project (projects), CS50 (problem sets), Khan Academy (mastery), Brilliant (conceptual interaction), For Dummies (accessible explanation), Boot.dev (programming progression), MIT OpenCourseWare (academic depth).
+Sample publicly accessible curricula and lessons; record URLs, date, audience, objectives, sequencing, lesson anatomy, practice, feedback, assessment and observed limitations. Separate observed patterns from hypotheses about effectiveness. Do not copy proprietary lessons or bypass access controls.
