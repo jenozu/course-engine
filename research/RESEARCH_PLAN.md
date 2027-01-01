@@ -1,0 +1,4 @@
+# Research plan
+Status: planned, not completed.
+Study instructional design, curriculum development and learning science. Investigate ADDIE, backward design, revised Bloom taxonomy, Gagne's nine events, Merrill's principles, cognitive load, mastery learning, constructivism, retrieval practice, spacing, scaffolding, project-based learning, PRIMM and Universal Design for Learning.
+For each source record bibliographic details, evidence strength, limitations, actionable principle, applicable subjects and a testable design rule. Distinguish empirical findings from practitioner conventions. Synthesize disagreements and avoid copying copyrighted text. Convert useful findings into versioned templates and rubrics; validate in real pilot lessons.
