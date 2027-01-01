@@ -1,0 +1,2 @@
+# Preliminary course quality rubric
+For each criterion mark pass, needs revision, or not applicable with evidence: factual accuracy, source reliability, prerequisite coverage, sequence, instructional depth, clarity, practical application, objective-assessment alignment, accessibility, consistency and export validity. Block release on material factual errors, fabricated references, broken required examples or missing essential prerequisites. Record other deficiencies for iteration. Pilot feedback is required before claiming educational effectiveness.
