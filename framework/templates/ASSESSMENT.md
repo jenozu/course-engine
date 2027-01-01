@@ -1,0 +1,2 @@
+# Assessment template
+Task ID; competency IDs; type (diagnostic/formative/independent/delayed); prerequisites; conditions; permitted assistance; prompt; expected evidence; rubric with critical criteria; configurable pass rule; feedback and remediation; source IDs. Keep solutions separate. Record actual evidence and uncertainty; do not infer mastery from completion.
