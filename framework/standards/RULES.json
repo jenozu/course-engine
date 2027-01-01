@@ -1,0 +1,167 @@
+{
+  "version": "1.0",
+  "status": "proposed",
+  "rules": [
+    {
+      "id": "ID01",
+      "name": "Measurable outcomes",
+      "check": "objective has performance, conditions and criteria",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "ID02",
+      "name": "Prerequisite graph",
+      "check": "acyclic graph; dependencies taught or diagnosed",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "ID03",
+      "name": "Assessment first",
+      "check": "essential objective linked to task and rubric",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "ID04",
+      "name": "Authentic application",
+      "check": "applied module has meaningful task or exception",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "ID05",
+      "name": "Prior knowledge and demonstration",
+      "check": "prerequisite prompt and explained example",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "ID06",
+      "name": "Fade assistance",
+      "check": "guided and separate independent task",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "ID07",
+      "name": "Feedback and transfer",
+      "check": "rationale and novel context",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "ID08",
+      "name": "Subject adaptation",
+      "check": "profile and justified exceptions",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "LS01",
+      "name": "Retrieval",
+      "check": "unit recall prompt with hidden answer",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "LS02",
+      "name": "Spacing",
+      "check": "competency-linked review queue",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "LS03",
+      "name": "Examples and problems",
+      "check": "procedural unit includes both",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "LS04",
+      "name": "Explain reasoning",
+      "check": "worked solution includes why",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "LS05",
+      "name": "Representations",
+      "check": "explicit mapping where useful",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "LS06",
+      "name": "Independent assessment",
+      "check": "distinct from worked example",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "LS07",
+      "name": "Corrective feedback",
+      "check": "rationale and remediation",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "LS08",
+      "name": "Mastery evidence",
+      "check": "type, date, assistance, performance; unassessed distinct",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "P01",
+      "name": "Course manifest",
+      "check": "audience, prerequisites, outcomes, duration, navigation",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "P02",
+      "name": "Workload",
+      "check": "activity types and time including practice",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "P03",
+      "name": "Integrated projects",
+      "check": "distributed applied tasks",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "P04",
+      "name": "Capstone",
+      "check": "multi-competency task and rubric where appropriate",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "P05",
+      "name": "Setup",
+      "check": "readiness and troubleshooting for tool-dependent courses",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "P06",
+      "name": "Reference navigation",
+      "check": "glossary or reference index",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    },
+    {
+      "id": "P07",
+      "name": "Honest delivery",
+      "check": "static tasks labeled static; no unsupported execution claims",
+      "verification": "mixed",
+      "applicability": "evaluate per subject; record justified exceptions"
+    }
+  ]
+}
